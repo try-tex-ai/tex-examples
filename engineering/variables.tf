@@ -17,7 +17,7 @@ variable "schedules" {
 variable "linear_writes" {
   description = "Linear's functions that write, each held for a person's approval in the session. Check them against the functions Linear's tool page in Tex lists: a function left out runs without approval."
   type        = list(string)
-  default     = ["create_issue", "update_issue", "create_comment"]
+  default     = ["create_issue", "update_issue", "create_comment", "create_project", "update_project", "create_issue_label"]
 }
 
 variable "sentry_tool" {
