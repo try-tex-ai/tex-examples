@@ -17,16 +17,18 @@ told again.
 
 ## Smaller agents, here
 
-Each folder is the agent Tex's console offers as a starter, made to post
-nowhere: an agent that would post to Slack writes in its answer what it
-would post. Their tools are your own accounts, and can write: before you
-press Run, open each tool's page in Tex and set the functions that write
-to Approve, so a call waits for a person, or Never. Tex lists them there.
+Each folder but research-desk is the agent Tex's console offers as a
+starter, made to post nowhere: an agent that would post to Slack writes
+in its answer what it would post. Their tools are your own accounts, and
+can write: before you press Run, open each tool's page in Tex and set
+the functions that write to Approve, so a call waits for a person, or
+Never. Tex lists them there.
 
 | Folder | Agents | Needs |
 |---|---|---|
 | [customer-call-digest](customer-call-digest) | Reads six sample customer calls and names the top 5 customer needs. | nothing: it runs on sample data |
 | [news-brief](news-brief) | Searches the web for what your team follows and writes a 5-line brief. | nothing |
+| [research-desk](research-desk) | Two agents as a team: a lead splits your question, gives each part to a researcher, and writes one answer from what comes back. | nothing |
 | [metrics-digest](metrics-digest) | Yesterday's signups, activity and revenue, with what moved. | PostHog, Stripe |
 | [engineering](engineering) | Sentry errors filed in Linear, a weekly changelog, and failed Vercel deploys with the commit that likely broke them, all on one knowledge base. | Sentry and Linear, GitHub, Vercel |
 
