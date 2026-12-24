@@ -4,7 +4,7 @@ resource "tex_knowledge_base" "news" {
   guidance    = "File what a person says about the topics, sources and companies they follow, and how they want the brief written, one page per subject under follows/ or style/."
 
   curator {
-    model          = "claude-sonnet-5-5"
+    model          = "claude-sonnet-5-6"
     tokens_per_day = 2500000
   }
 
@@ -17,7 +17,7 @@ resource "tex_knowledge_base" "news" {
 
 resource "tex_agent" "news_brief" {
   name           = "${var.name_prefix}news-brief"
-  model          = "claude-sonnet-5-5"
+  model          = "claude-sonnet-5-6"
   knowledge_base = tex_knowledge_base.news.name
   instructions   = file("${path.module}/agents/news-brief.md")
 

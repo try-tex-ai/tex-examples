@@ -4,7 +4,7 @@ resource "tex_knowledge_base" "metrics" {
   guidance    = "File what a person says about the metrics the team watches, the PostHog events and Stripe figures behind them, and when a number is unusual, one page per subject under metrics/."
 
   curator {
-    model          = "claude-opus-5-5"
+    model          = "claude-opus-5-6"
     tokens_per_day = 2500000
   }
 
@@ -17,7 +17,7 @@ resource "tex_knowledge_base" "metrics" {
 
 resource "tex_agent" "metrics_digest" {
   name           = "${var.name_prefix}metrics-digest"
-  model          = "claude-opus-5-5"
+  model          = "claude-opus-5-6"
   knowledge_base = tex_knowledge_base.metrics.name
   instructions   = file("${path.module}/agents/metrics-digest.md")
 

@@ -11,7 +11,7 @@ resource "tex_knowledge_base" "research" {
   guidance    = "File what a person says about sources to trust or avoid, and how they want research split up and written, one page per subject under research/."
 
   curator {
-    model          = "claude-sonnet-5-5"
+    model          = "claude-sonnet-5-6"
     tokens_per_day = 2500000
   }
 
@@ -26,7 +26,7 @@ resource "tex_knowledge_base" "research" {
 # and writes the answer from what comes back.
 resource "tex_agent" "lead" {
   name           = local.lead
-  model          = "claude-sonnet-5-5"
+  model          = "claude-sonnet-5-6"
   knowledge_base = tex_knowledge_base.research.name
   instructions   = templatefile("${path.module}/agents/research-lead.md", { researcher = local.researcher })
 
@@ -43,7 +43,7 @@ resource "tex_agent" "lead" {
 # of its own, so the parts are researched side by side.
 resource "tex_agent" "researcher" {
   name           = local.researcher
-  model          = "claude-sonnet-5-5"
+  model          = "claude-sonnet-5-6"
   knowledge_base = tex_knowledge_base.research.name
   instructions   = file("${path.module}/agents/researcher.md")
 
