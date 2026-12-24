@@ -14,7 +14,7 @@ resource "tex_knowledge_base" "demo" {
   guidance    = "File what a person says about Acme Corp's customers, market and priorities under acme/, one page per subject."
 
   curator {
-    model          = "claude-opus-5-5"
+    model          = "claude-opus-5-6"
     tokens_per_day = 2500000
   }
 
@@ -27,7 +27,7 @@ resource "tex_knowledge_base" "demo" {
 
 resource "tex_agent" "demo" {
   name           = "${var.name_prefix}demo"
-  model          = "claude-opus-5-5"
+  model          = "claude-opus-5-6"
   knowledge_base = tex_knowledge_base.demo.name
   instructions   = file("${path.module}/agents/demo.md")
 
