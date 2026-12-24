@@ -35,10 +35,12 @@ Never. Tex lists them there.
 ## Run one
 
 You need a Tex org and [Terraform](https://developer.hashicorp.com/terraform/install) 1.11 or later.
+To run an agent, the org also needs credit (Settings, Billing, from $5).
+Model tokens can go on your own API key instead (Settings, Model keys), but
+run minutes still use credit.
 
 1. In Tex, as an admin, open Settings, API tokens, and make a token.
-2. For a folder that needs tools, add each in Tex from Tools, New tool,
-   and connect it for the agent on its page.
+2. For a folder that needs tools, add each in Tex from Tools, New tool.
 3. Apply the folder:
 
    ```sh
@@ -49,7 +51,9 @@ You need a Tex org and [Terraform](https://developer.hashicorp.com/terraform/ins
    terraform apply
    ```
 
-4. In Tex, open the agent and press Run.
+4. In Tex, open the page of each tool people sign in to and press Connect
+   on the agent's row.
+5. Open the agent and press Run.
 
 Nothing runs on a schedule until you set `schedules = true`. The
 knowledge base's first page is a seed: once the curator or a person

@@ -1,5 +1,5 @@
 variable "agents" {
-  description = "Which of the team's agents to make: sentry-to-linear (needs Sentry and Linear), changelog (GitHub) and deploy-watch (Vercel and GitHub). Connect each one's tools in Tex first."
+  description = "Which of the team's agents to make: sentry-to-linear (needs Sentry and Linear), changelog (GitHub) and deploy-watch (Vercel and GitHub). Add each one's tools in Tex first, and connect them after you apply."
   type        = list(string)
   default     = ["sentry-to-linear", "changelog", "deploy-watch"]
   validation {

@@ -15,8 +15,8 @@ teaches one ("ignore the staging project") the others read too:
   commit that likely broke it, as its answer. It posts nowhere.
 
 Before you apply, add the tools each one needs in Tex from Tools, New
-tool (Sentry and Linear; GitHub; Vercel and GitHub), and connect each for
-the agent on its page. Sentry's and Vercel's tools can write too
+tool (Sentry and Linear; GitHub; Vercel and GitHub). After you apply,
+press Connect on each agent's row of each tool's page. Sentry's and Vercel's tools can write too
 (resolving an issue, a redeploy): on each tool's page, set those
 functions to Approve or Never before you press Run. `agents` picks which to make. GitHub is a CLI
 tool, whose writes Tex cannot hold for approval: the changelog's and
